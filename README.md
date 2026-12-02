@@ -9,3 +9,4 @@ SID: 2518670
 - Week 3: [week3.png](week3.png)
 - Week 4: [week4.png](week4.png)
 - Week 6: [week6.png](week6.png)
+- Week 7: [week7_part1.png](week7_part1.png), [week7_part2.png](week7_part2.png)
